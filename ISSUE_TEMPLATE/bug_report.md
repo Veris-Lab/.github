@@ -32,7 +32,7 @@ What actually happened. Include the full error message or stack trace if availab
 - Platform: (Android / iOS / Flutter / React Native)
 - OS version:
 - Device model:
-- Veris plan: (Starter / Regular / Pro / Sandbox)
+- Veris plan: (Sandbox / Spark / Build / Launch / Scale / Pro / Enterprise)
 
 ## Code sample
 
